@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+opencv-python
+matplotlib
+seaborn
+pillow
+scikit-learn
+rembg[cli]
